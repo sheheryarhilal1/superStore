@@ -231,6 +231,7 @@ Business Insights
 ## 👨‍💻 Author
 
 **Sheheryar Ahmed**
+**quebenix Technology**
 
 Data Analyst | Power BI | SQL | Python | Excel
 
