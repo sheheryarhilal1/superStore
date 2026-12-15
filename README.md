@@ -1,6 +1,6 @@
 # 🛒 Superstore Sales Analysis | Data Cleaning & Power BI Dashboard
 
-## 📌 Project Overview in detail 
+## 📌 Project Overview in detail with tools 
 
 This project focuses on analyzing the Superstore retail dataset to extract meaningful business insights through data cleaning, exploratory data analysis (EDA), and interactive Power BI dashboards.
 
